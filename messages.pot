@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-18 21:00+0000\n"
+"POT-Creation-Date: 2026-12-08 16:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,19 +25,19 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: templates/index.html:54 templates/index.html:155 templates/offline.html:54
+#: templates/index.html:54 templates/index.html:158 templates/offline.html:54
 msgid "Skills"
 msgstr ""
 
-#: templates/index.html:57 templates/index.html:247 templates/offline.html:57
+#: templates/index.html:57 templates/index.html:250 templates/offline.html:57
 msgid "Curriculum"
 msgstr ""
 
-#: templates/index.html:60 templates/index.html:309 templates/offline.html:60
+#: templates/index.html:60 templates/index.html:318 templates/offline.html:60
 msgid "Portfolio"
 msgstr ""
 
-#: templates/index.html:63 templates/index.html:428 templates/offline.html:63
+#: templates/index.html:63 templates/index.html:437 templates/offline.html:63
 msgid "Contact"
 msgstr ""
 
@@ -140,86 +140,86 @@ msgstr ""
 msgid " December 24, 1989"
 msgstr ""
 
-#: templates/index.html:132
+#: templates/index.html:134
 msgid "Age:"
 msgstr ""
 
-#: templates/index.html:133
+#: templates/index.html:136
 msgid "City:"
 msgstr ""
 
-#: templates/index.html:134
+#: templates/index.html:137
 msgid "Country:"
 msgstr ""
 
-#: templates/index.html:134
+#: templates/index.html:137
 msgid " Portugal"
 msgstr ""
 
-#: templates/index.html:139
+#: templates/index.html:142
 msgid "Hobby:"
 msgstr ""
 
-#: templates/index.html:139
+#: templates/index.html:142
 msgid " Hiking"
 msgstr ""
 
-#: templates/index.html:140
+#: templates/index.html:143
 msgid "Work:"
 msgstr ""
 
-#: templates/index.html:140
-msgid " On perssonal projects"
+#: templates/index.html:143
+msgid " Egocultum"
 msgstr ""
 
-#: templates/index.html:141
+#: templates/index.html:144
 msgid "Experience:"
 msgstr ""
 
-#: templates/index.html:141
+#: templates/index.html:144
 msgid " Mid-Level"
 msgstr ""
 
-#: templates/index.html:146
+#: templates/index.html:149
 msgid "Download my CV"
 msgstr ""
 
-#: templates/index.html:156
+#: templates/index.html:159
 msgid ""
 "Throughout my time as a professional I have acquired some technical and "
 "soft skills, most of them are here, according to the percentage of "
 "knowledge I believe I have in each of them."
 msgstr ""
 
-#: templates/index.html:205
+#: templates/index.html:208
 msgid "Graphic Design"
 msgstr ""
 
-#: templates/index.html:229
+#: templates/index.html:232
 msgid "Artificial Intelligence (AI)"
 msgstr ""
 
-#: templates/index.html:233
+#: templates/index.html:236
 msgid "Communication"
 msgstr ""
 
-#: templates/index.html:237
+#: templates/index.html:240
 msgid "Time management"
 msgstr ""
 
-#: templates/index.html:250
+#: templates/index.html:253
 msgid "Education"
 msgstr ""
 
-#: templates/index.html:252
+#: templates/index.html:255
 msgid "Front End Web Developer"
 msgstr ""
 
-#: templates/index.html:254
+#: templates/index.html:257
 msgid "UDACITY, Portugal"
 msgstr ""
 
-#: templates/index.html:255
+#: templates/index.html:258
 msgid ""
 "A Front-End Web Developer is responsible for creating the visual and "
 "interactive aspects of a website or web application that users directly "
@@ -231,54 +231,64 @@ msgid ""
 "to deliver seamless user experiences."
 msgstr ""
 
-#: templates/index.html:258
+#: templates/index.html:261
 msgid "Full-Stack Software Developer"
 msgstr ""
 
-#: templates/index.html:260
+#: templates/index.html:263
 msgid "Online, Spain"
 msgstr ""
 
-#: templates/index.html:261
+#: templates/index.html:264
 msgid ""
 "Hands-on program to become a Full-Stack Software Developer, focusing on "
 "mastering both frontend and backend technologies."
 msgstr ""
 
-#: templates/index.html:264
+#: templates/index.html:267
 msgid "Development of multimedia products"
 msgstr ""
 
-#: templates/index.html:267
+#: templates/index.html:270
 msgid ""
 "Specialized in multimedia product development, gaining practical skills "
 "in the latest digital design and media production technologies."
 msgstr ""
 
-#: templates/index.html:270
+#: templates/index.html:273
 msgid "Degree in Human Biology"
 msgstr ""
 
-#: templates/index.html:272
+#: templates/index.html:275
 msgid "Évora University"
 msgstr ""
 
-#: templates/index.html:273
+#: templates/index.html:276
 msgid ""
 "Completed a comprehensive study in Human Biology, acquiring a strong "
 "foundation in biological sciences and their application to human health "
 "and disease."
 msgstr ""
 
-#: templates/index.html:277
+#: templates/index.html:280
 msgid "Professional"
 msgstr ""
 
-#: templates/index.html:279
-msgid "Technical Consultant"
+#: templates/index.html:282
+msgid "Developer"
 msgstr ""
 
-#: templates/index.html:282
+#: templates/index.html:285
+msgid ""
+"A developer who reviews, analyzes, and detects errors in the code in "
+"order to make improvements and develop new features."
+msgstr ""
+
+#: templates/index.html:288
+msgid "Data Analyst"
+msgstr ""
+
+#: templates/index.html:291
 msgid ""
 "Is a professional who Gathered client requirements and delivered scalable"
 " data and analytics solutions. Supported data integration, reporting "
@@ -287,26 +297,26 @@ msgid ""
 "troubleshooting, documentation, and client support."
 msgstr ""
 
-#: templates/index.html:285
+#: templates/index.html:294
 msgid "Developer Rookie"
 msgstr ""
 
-#: templates/index.html:288
+#: templates/index.html:297
 msgid ""
 "In OutSystems, a Developer Rookie is a beginner-level developer learning "
 "the basics of the platform, including data modeling, UI development, "
 "business logic, and integrations."
 msgstr ""
 
-#: templates/index.html:291
+#: templates/index.html:300
 msgid "Full-Stack Developer"
 msgstr ""
 
-#: templates/index.html:292
+#: templates/index.html:301
 msgid "02/2024 - 07/2024"
 msgstr ""
 
-#: templates/index.html:294
+#: templates/index.html:303
 msgid ""
 "Develop user-friendly web interfaces using HTML, CSS, and JavaScript. "
 "Participate in code reviews and provide constructive feedback. "
@@ -314,24 +324,24 @@ msgid ""
 "components."
 msgstr ""
 
-#: templates/index.html:297
+#: templates/index.html:306
 msgid "Graphic designer"
 msgstr ""
 
-#: templates/index.html:300
+#: templates/index.html:309
 msgid ""
 "Assisting in the management of the company's website development, like, "
 "taking photographs and designing them, updating its content in the "
 "website's admin dashboard, and reporting problems that would appear."
 msgstr ""
 
-#: templates/index.html:321
+#: templates/index.html:330
 msgid ""
 "Develop during a programming bootcamp, an e-commerce platform where users"
 " can browse, review, purchase."
 msgstr ""
 
-#: templates/index.html:341
+#: templates/index.html:350
 msgid ""
 "It is a desktop application developed with Python, PyQt (a set of Python "
 "bindings for the Qt application framework used for building graphical "
@@ -339,58 +349,58 @@ msgid ""
 "used for database interactions) to efficiently manage personal finances."
 msgstr ""
 
-#: templates/index.html:360
+#: templates/index.html:369
 msgid "Is an application to assist in task management, for internal roles."
 msgstr ""
 
-#: templates/index.html:378
+#: templates/index.html:387
 msgid "My design portfolio"
 msgstr ""
 
-#: templates/index.html:379
+#: templates/index.html:388
 msgid ""
 "Work developed in my CET, using techniques like, Adobe Illustrator, Adobe"
 " Photoshop, Adobe After Effects, Adobe Premier, Photography and 3ds Max. "
 "The language I selected to present my work was Portuguese."
 msgstr ""
 
-#: templates/index.html:391
+#: templates/index.html:400
 msgid "Previous"
 msgstr ""
 
-#: templates/index.html:395
+#: templates/index.html:404
 msgid "Next"
 msgstr ""
 
-#: templates/index.html:413
+#: templates/index.html:422
 msgid "Location:"
 msgstr ""
 
-#: templates/index.html:417 templates/index.html:438
+#: templates/index.html:426 templates/index.html:447
 msgid "Email:"
 msgstr ""
 
-#: templates/index.html:434
+#: templates/index.html:443
 msgid "Name:"
 msgstr ""
 
-#: templates/index.html:435
+#: templates/index.html:444
 msgid "Write your name"
 msgstr ""
 
-#: templates/index.html:439
+#: templates/index.html:448
 msgid "Write your email"
 msgstr ""
 
-#: templates/index.html:442
+#: templates/index.html:451
 msgid "Message:"
 msgstr ""
 
-#: templates/index.html:443
+#: templates/index.html:452
 msgid "Write your message"
 msgstr ""
 
-#: templates/index.html:446
+#: templates/index.html:455
 msgid "Send"
 msgstr ""
 
